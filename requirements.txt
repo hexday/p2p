@@ -1,0 +1,7 @@
+
+python -m venv venv
+.\venv\Scripts\activate     # در ویندوز
+source venv/bin/activate    # در لینوکس/مک
+
+pip install websockets cryptography rich pyperclip
+
